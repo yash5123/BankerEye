@@ -1,0 +1,52 @@
+# Public tree: application, entry points and canonical source data only.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/.env.example
+!/.streamlit/
+/.streamlit/*
+!/.streamlit/config.toml
+!/backend/
+!/frontend/
+!/scripts/
+/scripts/*
+!/scripts/reorganize_and_clean_datasets.py
+!/benchmarks/
+/benchmarks/*
+!/benchmarks/load_test.py
+!/dataset/
+/dataset/*
+!/dataset/Data Cleaning & Splitting/
+/dataset/Data Cleaning & Splitting/*
+!/dataset/Data Cleaning & Splitting/1_uci_bank_marketing_canonical/
+/dataset/Data Cleaning & Splitting/1_uci_bank_marketing_canonical/*
+!/dataset/Data Cleaning & Splitting/1_uci_bank_marketing_canonical/01_Raw_Data/
+**/01_Raw_Data/*
+!**/01_Raw_Data/bank-full.csv
+!**/01_Raw_Data/bank.csv
+!**/01_Raw_Data/bank-names.txt
+
+# Local settings and generated artifacts
+.env
+.env.*
+!/.env.example
+secrets.toml
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db
+*.log
+/backend/saved_models/
+*.joblib
+*.pkl
+*.pdf
+*.tex
+*.docx
+*.pptx
+*.bib
+*.ipynb
